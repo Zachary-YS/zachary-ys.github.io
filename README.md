@@ -35,6 +35,6 @@ DNS at GitHub Pages.
 
 - [ ] Add Google Scholar link (commented out in the profile `links` block).
 - [ ] Replace `images/alv.svg` with the real ALV teaser once public; add arXiv / project links.
-- [ ] Confirm months of the National Scholarship (set to 2026-10) and MCM/ICM result (set to 2026-04) in News.
+- [ ] Confirm months of the National Scholarship (2024, month set to 10) and MCM/ICM result (set to 2026-04) in News.
 - [ ] Fill in years for the Robotic Dog Competition and AI Challenge awards.
 - [ ] Decide whether to enable the "applying for PhD" line (commented out in the profile).
