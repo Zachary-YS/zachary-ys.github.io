@@ -47,13 +47,12 @@
   <div class="intro-glow intro-glow--b" aria-hidden="true"></div>
   <div class="wrap intro-grid">
     <div class="intro-copy">
-      <p class="application-note reveal"><span class="status-dot" aria-hidden="true"></span><span>Applying for <strong>Fall 2027 PhD programs</strong></span></p>
-      <h1 class="reveal reveal-d1">Yingsheng Zhang <span class="cn">张颖盛</span></h1>
-      <p class="research-statement reveal reveal-d2">
+      <h1 >Yingsheng Zhang <span class="cn">张颖盛</span></h1>
+      <p class="research-statement">
         Toward <strong>whole-body intelligence</strong> for humanoid robots:
         learning to <strong>move, understand and see</strong> as one.
       </p>
-      <div class="intro-bio reveal reveal-d3">
+      <div class="intro-bio">
         <p>
           I work on humanoid robot learning. I develop
           <strong class="key-phrase">vision-language-action policies and whole-body controllers</strong>
@@ -69,12 +68,8 @@
           the first student from Hong Kong, Macau or Taiwan at Tsinghua to do so.
         </p>
       </div>
-      <ul class="interests reveal reveal-d3">
-        <li><strong>Whole-body control</strong><span>Motion tracking, action representations and real-robot deployment on humanoids.</span></li>
-        <li><strong>VLA and generative policies</strong><span>Flow-matching and diffusion-transformer policies for loco-manipulation.</span></li>
-        <li><strong>World models</strong><span>Cross-embodiment video prediction for policy evaluation and planning.</span></li>
-      </ul>
-      <div class="intro-actions reveal reveal-d3">
+      <p class="application-note"><span class="status-dot" aria-hidden="true"></span><span>Applying for <strong>Fall 2027 PhD programs</strong>.</span></p>
+      <div class="intro-actions">
         <a class="cv-link" href="files/cv_yingsheng_zhang.pdf" target="_blank" rel="noopener">CV <span class="file-type">PDF</span></a>
         <a href="mailto:yingchen23@mails.tsinghua.edu.cn">Email</a>
         <a href="https://scholar.google.com/citations?user=MCyEMLcAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
@@ -82,7 +77,7 @@
       </div>
     </div>
 
-    <figure class="intro-side reveal reveal-d2">
+    <figure class="intro-side">
       <img class="portrait" src="images/portrait.jpg" width="700" height="800" alt="Yingsheng Zhang by the lake at Beihai Park, Beijing" fetchpriority="high">
       <figcaption>Beihai Park, Beijing</figcaption>
     </figure>
@@ -92,12 +87,12 @@
 <!-- ===================== News ===================== -->
 <section class="section" id="news">
   <div class="wrap">
-    <div class="sec-head reveal">
+    <div class="sec-head">
       <span class="sec-num">01</span>
       <h2>News</h2>
       <button type="button" class="news-more" id="news-toggle" aria-expanded="false">All news <span aria-hidden="true">↓</span></button>
     </div>
-    <ul class="news-list reveal" id="news-list">
+    <ul class="news-list" id="news-list">
       <li class="news-item"><span class="news-date">11/2026</span><span class="news-content">Our paper <a href="https://arxiv.org/abs/2611.37854">ALV</a>, building humanoid <strong>whole-body intelligence</strong> from action to language to vision, is out on arXiv.</span></li>
       <li class="news-item"><span class="news-date">11/2026</span><span class="news-content"><a href="https://arxiv.org/abs/2611.21607">ScaleVLA</a>, scaling VLA models to a <strong>552B</strong> backbone, is out on arXiv.</span></li>
       <li class="news-item"><span class="news-date">10/2026</span><span class="news-content"><a href="https://arxiv.org/abs/2610.26855">Ropedia W0</a>, a cross-embodiment loco-manipulation <strong>world model</strong>, is out on arXiv.</span></li>
@@ -115,25 +110,26 @@
 <!-- ===================== Publications ===================== -->
 <section class="section" id="publications">
   <div class="wrap">
-    <div class="sec-head reveal">
+    <div class="sec-head">
       <span class="sec-num">02</span>
       <h2>Publications</h2>
       <span class="sec-note">* Equal contribution</span>
     </div>
 
     <div class="pub-list">
-      <article class="pub-item reveal">
+      <article class="pub-item">
         <div class="pub-thumb"><img src="images/alv.jpg" alt="ALV"></div>
         <div class="pub-body">
           <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.37854">ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision</a></h3>
-          <p class="pub-authors">Zhuo Cao, <strong>Yingsheng Zhang</strong>, Zekun Qi, Xuchuan Chen, Zekai Li, Dairu Liu, Ruixi Yu, Luyang Niu, He Wang, Li Yi</p>
+          <p class="pub-authors">Zhuo Cao*, <strong>Yingsheng Zhang</strong>*, Zekun Qi, Xuchuan Chen, Zekai Li, Dairu Liu, Ruixi Yu, Luyang Niu, He Wang, Li Yi</p>
+          <p class="pub-note">* Equal contribution, listed in random order</p>
           <p class="pub-meta"><span class="tag">Preprint</span><span class="pub-year">arXiv Preprint, 2026</span>
-            <span class="pub-links"><a href="https://arxiv.org/abs/2611.37854">arXiv</a><a href="https://galaxygeneralrobotics.github.io/alv/">Project Page</a></span></p>
+            <span class="pub-links"><a href="https://arxiv.org/abs/2611.37854">arXiv</a><a href="https://galaxygeneralrobotics.github.io/alv/">Project Page</a><a href="https://github.com/GalaxyGeneralRobotics/ALV">Code</a></span></p>
           <p class="pub-desc">Whole-body intelligence built from the body up: an execution-grounded action space from tracker-verified motion, a language-conditioned flow policy for interactive whole-body control, then visual conditioning post-trained on teleoperated data. I led the VLA and whole-body tracking integration and the real-robot deployment on Unitree G1.</p>
         </div>
       </article>
 
-      <article class="pub-item reveal">
+      <article class="pub-item">
         <div class="pub-thumb"><img src="images/scalevla.jpg" alt="ScaleVLA"></div>
         <div class="pub-body">
           <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.21607">ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters</a></h3>
@@ -144,7 +140,7 @@
         </div>
       </article>
 
-      <article class="pub-item reveal">
+      <article class="pub-item">
         <div class="pub-thumb"><img src="images/ropedia.jpg" alt="Ropedia W0"></div>
         <div class="pub-body">
           <h3 class="pub-title"><a href="https://arxiv.org/abs/2610.26855">Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience</a></h3>
@@ -155,7 +151,7 @@
         </div>
       </article>
 
-      <article class="pub-item reveal">
+      <article class="pub-item">
         <div class="pub-thumb"><img src="images/rmbench.jpg" alt="RMBench"></div>
         <div class="pub-body">
           <h3 class="pub-title"><a href="https://arxiv.org/abs/2603.01229">RMBench: Memory-Dependent Robotic Manipulation Benchmark with Insights into Policy Design</a></h3>
@@ -166,17 +162,6 @@
         </div>
       </article>
 
-      <article class="pub-item reveal">
-        <div class="pub-thumb pub-thumb--text"><span>OpenReview</span></div>
-        <div class="pub-body">
-          <!-- TODO: fill in the exact title and author list from https://openreview.net/forum?id=TcdBf4rmlD -->
-          <h3 class="pub-title"><a href="https://openreview.net/forum?id=TcdBf4rmlD">Optimizing Multi-Turn Dialogue Systems for Large Language Models</a></h3>
-          <p class="pub-authors">With collaborators at IIIS, Tsinghua University, including <strong>Yingsheng Zhang</strong></p>
-          <p class="pub-meta"><span class="tag tag-muted">Under review</span><span class="pub-year">OpenReview, 2026</span>
-            <span class="pub-links"><a href="https://openreview.net/forum?id=TcdBf4rmlD">OpenReview</a></span></p>
-          <p class="pub-desc">I led the full-cycle experiments and analysis for optimizing multi-turn LLM dialogue systems.</p>
-        </div>
-      </article>
     </div>
   </div>
 </section>
@@ -184,11 +169,11 @@
 <!-- ===================== Experience ===================== -->
 <section class="section" id="experience">
   <div class="wrap">
-    <div class="sec-head reveal">
+    <div class="sec-head">
       <span class="sec-num">03</span>
       <h2>Research experience</h2>
     </div>
-    <ol class="timeline reveal">
+    <ol class="timeline">
       <li>
         <span class="tl-date">Jun 2026 – Present</span>
         <div class="tl-body">
@@ -231,11 +216,11 @@
 <!-- ===================== Education ===================== -->
 <section class="section" id="education">
   <div class="wrap">
-    <div class="sec-head reveal">
+    <div class="sec-head">
       <span class="sec-num">04</span>
       <h2>Education</h2>
     </div>
-    <div class="edu reveal">
+    <div class="edu">
       <div class="edu-main">
         <h3><a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a></h3>
         <p class="edu-degree">B.Eng. in Automation · <a href="https://www.au.tsinghua.edu.cn/">Department of Automation</a></p>
@@ -254,11 +239,11 @@
 <!-- ===================== Honors ===================== -->
 <section class="section" id="honors">
   <div class="wrap">
-    <div class="sec-head reveal">
+    <div class="sec-head">
       <span class="sec-num">05</span>
       <h2>Honors &amp; Awards</h2>
     </div>
-    <div class="honor-cols reveal">
+    <div class="honor-cols">
       <div class="honor-col">
         <h3 class="honor-col-title">Scholarships</h3>
         <ul class="honor-list">
@@ -287,7 +272,7 @@
 
 <!-- ===================== Beyond ===================== -->
 <section class="section" id="beyond">
-  <div class="wrap beyond reveal">
+  <div class="wrap beyond">
     <div class="sec-head">
       <span class="sec-num">06</span>
       <h2>Beyond research</h2>
@@ -304,7 +289,7 @@
 <!-- ===================== Get in touch ===================== -->
 <section class="section section--contact" id="contact">
   <div class="wrap">
-    <div class="contact reveal">
+    <div class="contact">
       <div class="contact-copy">
         <span class="sec-num">07</span>
         <h2>Get in touch</h2>
@@ -334,15 +319,6 @@
 
 <script>
 (function () {
-  // Reveal on scroll
-  var els = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
-    els.forEach(function (el) { io.observe(el); });
-  } else { els.forEach(function (el) { el.classList.add('visible'); }); }
-
   // News: show all / fewer
   var btn = document.getElementById('news-toggle'), list = document.getElementById('news-list');
   if (btn && list) btn.addEventListener('click', function () {
