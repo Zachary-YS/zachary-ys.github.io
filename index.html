@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yingsheng Zhang (张颖盛)</title>
-  <meta name="description" content="Yingsheng Zhang (张颖盛) — undergraduate at Tsinghua University working on embodied AI: humanoid whole-body intelligence, VLA models and world models.">
+  <meta name="description" content="Yingsheng Zhang (张颖盛) — undergraduate at Tsinghua University working on humanoid whole-body intelligence, vision-language-action models and world models.">
   <meta name="author" content="Yingsheng Zhang">
   <link rel="canonical" href="https://zachary-ys.github.io/">
   <meta property="og:title" content="Yingsheng Zhang (张颖盛)">
-  <meta property="og:description" content="Undergraduate at Tsinghua University working on embodied AI: humanoid whole-body intelligence, VLA models and world models.">
+  <meta property="og:description" content="Undergraduate at Tsinghua University working on humanoid whole-body intelligence, vision-language-action models and world models.">
   <meta property="og:image" content="https://zachary-ys.github.io/images/portrait.jpg">
   <meta property="og:url" content="https://zachary-ys.github.io/">
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
@@ -24,14 +24,16 @@
 <nav class="nav" id="nav">
   <div class="nav-blur" aria-hidden="true"></div>
   <div class="wrap nav-inner">
-    <a class="nav-logo" href="#top">Yingsheng Zhang</a>
+    <a class="nav-logo" href="#top">Yingsheng Zhang<span class="name-dot" aria-hidden="true">.</span></a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
     <div class="nav-links" id="nav-links">
       <a href="#about">About</a>
       <a href="#news">News</a>
       <a href="#publications">Publications</a>
       <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
       <a href="#honors">Honors</a>
+      <a href="#contact">Contact</a>
       <a class="nav-cv" href="files/cv_yingsheng_zhang.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a>
     </div>
   </div>
@@ -39,26 +41,32 @@
 
 <main id="top">
 
-<!-- ===================== Hero ===================== -->
+<!-- ===================== Hero / About ===================== -->
 <header class="intro" id="about">
-  <div class="intro-glow" aria-hidden="true"></div>
+  <div class="intro-glow intro-glow--a" aria-hidden="true"></div>
+  <div class="intro-glow intro-glow--b" aria-hidden="true"></div>
   <div class="wrap intro-grid">
     <div class="intro-copy">
-      <p class="eyebrow reveal">Embodied AI · Humanoid Robotics</p>
+      <p class="eyebrow reveal">Tsinghua University · Undergraduate researcher</p>
       <h1 class="reveal reveal-d1">Yingsheng Zhang <span class="cn">张颖盛</span></h1>
-      <p class="intro-sub reveal reveal-d2">Undergraduate · <a href="https://www.au.tsinghua.edu.cn/">Department of Automation</a>, Tsinghua University</p>
+      <p class="research-statement reveal reveal-d2">
+        Toward <strong>whole-body intelligence</strong> for humanoid robots:
+        learning to <strong>move, understand and see</strong> as one.
+      </p>
       <div class="intro-bio reveal reveal-d3">
         <p>
-          I am a senior undergraduate in the Department of Automation at
-          <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>, in the General Artificial Intelligence
-          Experimental Class (通班). I currently work on humanoid robot learning as a research intern at
-          <a href="https://www.galbot.com/">Galbot</a>.
+          I work on humanoid robot learning. I develop
+          <strong class="key-phrase">vision-language-action policies and whole-body controllers</strong>
+          that scale with data and hold up on real robots, and I use <strong>world models</strong> to let robots
+          anticipate the consequences of their actions. I am recently interested in building this intelligence
+          bottom-up, from action to language to vision, so that high-level reasoning rests on reliable motor skills.
         </p>
         <p>
-          My research focuses on <strong>humanoid whole-body intelligence</strong>: enabling humanoid robots to move,
-          understand and perceive as one unified system, with methods that scale with data and hold up on real hardware.
-          I am recently interested in building this intelligence <strong>bottom-up, from action to language to vision</strong>,
-          so that high-level reasoning rests on reliable motor skills.
+          I am a B.Eng. student in Automation at <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>
+          and a member of the THU Tong Class (General AI Experimental Class, 通班), graduating in 2027.
+          I currently work on humanoid whole-body intelligence as a research intern at
+          <a href="https://www.galbot.com/">Galbot</a>. In 2024 I received the <strong>National Scholarship</strong>,
+          the first student from Hong Kong, Macau or Taiwan at Tsinghua to do so.
         </p>
       </div>
       <ul class="interests reveal reveal-d3">
@@ -66,23 +74,23 @@
         <li><strong>VLA and generative policies</strong><span>Flow-matching and diffusion-transformer policies for loco-manipulation.</span></li>
         <li><strong>World models</strong><span>Cross-embodiment video prediction for policy evaluation and planning.</span></li>
       </ul>
-      <p class="intro-bio reveal reveal-d3">Feel free to reach out if you are interested in my work or would just like to chat.</p>
       <div class="intro-actions reveal reveal-d3">
-        <a href="mailto:yingchen23@mails.tsinghua.edu.cn">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm.8 2.2v.6l7.2 4.9 7.2-4.9v-.6L12 12.1 4.8 7.2Z"/></svg>Email</a>
-        <a href="https://github.com/Zachary-YS" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.2-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.3 4.7-4.6 4.9.4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>GitHub</a>
-        <a href="files/cv_yingsheng_zhang.pdf" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Zm7 1.5V8h4.5L13 3.5ZM8 12h8v1.6H8V12Zm0 3.4h8V17H8v-1.6Z"/></svg>CV</a>
+        <a class="cv-link" href="files/cv_yingsheng_zhang.pdf" target="_blank" rel="noopener">CV <span class="file-type">PDF</span></a>
+        <a href="mailto:yingchen23@mails.tsinghua.edu.cn">Email</a>
+        <a href="https://github.com/Zachary-YS" target="_blank" rel="noopener">GitHub</a>
         <!-- TODO: add your Google Scholar profile
-        <a href="https://scholar.google.com/citations?user=XXXX" target="_blank" rel="noopener">Scholar</a>
+        <a href="https://scholar.google.com/citations?user=XXXX" target="_blank" rel="noopener">Google Scholar</a>
         -->
       </div>
+      <!-- TODO: uncomment if you are applying for PhD programs.
+      <p class="application-note reveal reveal-d3"><span class="status-dot" aria-hidden="true"></span><span>Applying for <strong>Fall 2027 PhD programs.</strong></span></p>
+      -->
     </div>
 
-    <aside class="intro-side reveal reveal-d2">
-      <img class="portrait" src="images/portrait.jpg" width="640" height="800" alt="Yingsheng Zhang">
-    </aside>
+    <figure class="intro-side reveal reveal-d2">
+      <img class="portrait" src="images/portrait.jpg" width="700" height="800" alt="Yingsheng Zhang by the lake at Beihai Park, Beijing" fetchpriority="high">
+      <figcaption>Beihai Park, Beijing</figcaption>
+    </figure>
   </div>
 </header>
 
@@ -172,7 +180,7 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="sec-num">03</span>
-      <h2>Experience</h2>
+      <h2>Research experience</h2>
     </div>
     <ol class="timeline reveal">
       <li>
@@ -210,14 +218,31 @@
           <p>Parallel strategies for distributed LLM inference; co-authored a paper on multi-turn LLM dialogue optimization (under review).</p>
         </div>
       </li>
-      <li>
-        <span class="tl-date">Aug 2023 – Jul 2027</span>
-        <div class="tl-body">
-          <h3>Tsinghua University <span class="tl-role">B.Eng. in Automation, General AI Experimental Class (通班)</span></h3>
-          <p>GPA 3.9 / 4.0 · Rank 5 / 172 · Expected graduation July 2027.</p>
-        </div>
-      </li>
     </ol>
+  </div>
+</section>
+
+<!-- ===================== Education ===================== -->
+<section class="section" id="education">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">04</span>
+      <h2>Education</h2>
+    </div>
+    <div class="edu reveal">
+      <div class="edu-main">
+        <h3><a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a></h3>
+        <p class="edu-degree">B.Eng. in Automation · <a href="https://www.au.tsinghua.edu.cn/">Department of Automation</a></p>
+        <p class="edu-date">Aug 2023 – Jul 2027 (expected)</p>
+        <p class="edu-note">Member of the THU Tong Class (General Artificial Intelligence Experimental Class, 通班), an interdisciplinary AI training program.</p>
+        <p class="edu-courses"><span class="edu-label">Selected courses</span> Principles of Artificial Intelligence · Computer Vision · Intelligent Robotics: Dynamics and Control · AGI System Platform · Automatic Control Theory · Stochastic Mathematics and Statistics</p>
+      </div>
+      <dl class="edu-stats">
+        <div><dt>GPA</dt><dd>3.9 <span>/ 4.0</span></dd></div>
+        <div><dt>Rank</dt><dd>5 <span>/ 172</span></dd></div>
+        <div><dt>Top</dt><dd>3<span>%</span></dd></div>
+      </dl>
+    </div>
   </div>
 </section>
 
@@ -225,7 +250,7 @@
 <section class="section" id="honors">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="sec-num">04</span>
+      <span class="sec-num">05</span>
       <h2>Honors &amp; Awards</h2>
     </div>
     <div class="honor-cols reveal">
@@ -255,11 +280,11 @@
 </section>
 
 <!-- ===================== Beyond ===================== -->
-<section class="section section--soft" id="beyond">
+<section class="section" id="beyond">
   <div class="wrap beyond reveal">
     <div class="sec-head">
-      <span class="sec-num">05</span>
-      <h2>Beyond Research</h2>
+      <span class="sec-num">06</span>
+      <h2>Beyond research</h2>
     </div>
     <p>
       I grew up in Macau and speak Cantonese natively. On campus I write English-language stories for Tsinghua’s
@@ -273,12 +298,33 @@
   </div>
 </section>
 
+<!-- ===================== Get in touch ===================== -->
+<section class="section section--contact" id="contact">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div class="contact-copy">
+        <span class="sec-num">07</span>
+        <h2>Get in touch</h2>
+        <p>
+          I am always happy to talk about humanoid robots, embodied AI, or life at Tsinghua.
+          Email is the best way to reach me.
+        </p>
+      </div>
+      <div class="contact-links">
+        <a class="contact-mail" href="mailto:yingchen23@mails.tsinghua.edu.cn">yingchen23@mails.tsinghua.edu.cn</a>
+        <a href="https://github.com/Zachary-YS" target="_blank" rel="noopener">github.com/Zachary-YS</a>
+        <span class="contact-loc">Tsinghua University · Beijing, China</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <footer>
   <div class="wrap footer-inner">
-    <span>© 2026 Yingsheng Zhang · <a href="mailto:yingchen23@mails.tsinghua.edu.cn">yingchen23@mails.tsinghua.edu.cn</a></span>
-    <span>Last updated Nov 2026</span>
+    <span>© 2026 Yingsheng Zhang</span>
+    <span>Updated November 2026 · <a href="#top">Back to top ↑</a></span>
   </div>
 </footer>
 
