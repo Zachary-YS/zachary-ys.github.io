@@ -9,7 +9,7 @@ Live at: https://zachary-ys.github.io/
 ```
 index.html        the whole site (profile, news, publications, experience, honors)
 stylesheet.css    styles; colors live in the :root block at the top
-images/           portrait.jpg (640x800 crop of Desktop/cv/photo.jpg), paper thumbnails, alv.svg placeholder, favicon.svg
+images/           portrait.jpg (700x800 crop of Desktop/cv/photo.jpg), paper thumbnails, favicon.svg
 files/            cv_yingsheng_zhang.pdf
 .nojekyll         tells GitHub Pages to serve files as-is
 ```
@@ -33,8 +33,6 @@ DNS at GitHub Pages.
 
 ## TODO
 
-- [ ] Add Google Scholar link (commented out in the profile `links` block).
-- [ ] Replace `images/alv.svg` with the real ALV teaser once public; add arXiv / project links.
+- [ ] Fill in the exact title and author list of the OpenReview paper (https://openreview.net/forum?id=TcdBf4rmlD); the current title is a placeholder.
 - [ ] Confirm months of the National Scholarship (2024, month set to 10) and MCM/ICM result (set to 2026-04) in News.
 - [ ] Fill in years for the Robotic Dog Competition and AI Challenge awards.
-- [ ] Decide whether to enable the "applying for PhD" line (commented out in the profile).
