@@ -1,0 +1,247 @@
+/* Yingsheng Zhang — personal homepage
+   Single-page academic layout. Purple accent matches the CV. */
+
+:root {
+  --accent: #5b1f78;
+  --accent-2: #8c6aa3;
+  --accent-bg: #f3ecf7;
+  --accent-line: #e6dded;
+  --text: #1d1d1f;
+  --muted: #5a5a63;
+  --page: #faf9fb;
+  --card: #ffffff;
+  --radius: 14px;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+          "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color .15s ease, color .15s ease;
+}
+a:hover { border-bottom-color: var(--accent-2); }
+
+b, strong { font-weight: 600; }
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 28px 20px 40px;
+}
+
+/* ---------- cards ---------- */
+.card {
+  background: var(--card);
+  border: 1px solid var(--accent-line);
+  border-radius: var(--radius);
+  padding: 30px 36px;
+  margin-bottom: 22px;
+  box-shadow: 0 1px 2px rgba(91, 31, 120, 0.04), 0 8px 24px -18px rgba(91, 31, 120, 0.18);
+}
+
+h2 {
+  margin: 0 0 18px;
+  padding-bottom: 10px;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent-bg);
+  letter-spacing: .01em;
+}
+
+p { margin: 0 0 12px; }
+p:last-child { margin-bottom: 0; }
+
+.muted { color: var(--muted); }
+.note { color: var(--muted); font-size: .92rem; margin-bottom: 18px; }
+.highlight-text { color: var(--accent); font-weight: 600; }
+
+/* ---------- profile ---------- */
+.profile {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+.profile-text { flex: 1; min-width: 0; }
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 2.15rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  line-height: 1.2;
+}
+h1 .cn {
+  margin-left: 8px;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+.role {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.profile-photo-wrap { flex-shrink: 0; }
+.profile-photo {
+  display: block;
+  width: 200px;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 30px -14px rgba(91, 31, 120, 0.45);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+.links a {
+  display: inline-block;
+  padding: 6px 16px;
+  border: 1px solid var(--accent-line);
+  border-radius: 999px;
+  background: var(--accent-bg);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: .92rem;
+  transition: background .15s ease, border-color .15s ease;
+}
+.links a:hover { background: #ebdff3; border-color: var(--accent-2); }
+
+/* ---------- news & timeline ---------- */
+ul.news, ul.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+ul.news li, ul.timeline li {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 18px;
+  padding: 7px 0;
+}
+ul.timeline li { grid-template-columns: 150px 1fr; padding: 10px 0; }
+ul.timeline.compact li { grid-template-columns: 64px 1fr; padding: 6px 0; }
+ul.news li + li, ul.timeline li + li { border-top: 1px dashed var(--accent-line); }
+
+.date {
+  color: var(--accent-2);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  font-size: .92rem;
+  padding-top: 2px;
+  white-space: nowrap;
+}
+.date .muted { font-weight: 400; font-size: .85rem; }
+
+/* ---------- publications ---------- */
+.pub {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 28px;
+  padding: 20px 0;
+}
+.pub + .pub { border-top: 1px solid var(--accent-line); }
+
+.pub-media {
+  width: 230px;
+  height: 150px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--accent-line);
+  background: var(--accent-bg);
+}
+.pub-media img, .pub-media video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .3s ease;
+}
+.pub:hover .pub-media img { transform: scale(1.03); }
+
+.pub-title {
+  font-size: 1.06rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+.pub-authors { font-size: .95rem; margin-bottom: 4px; }
+.pub-venue { color: var(--muted); font-size: .92rem; margin-bottom: 8px; }
+.pub-desc { color: var(--muted); font-size: .92rem; margin: 10px 0 0; }
+
+.badge {
+  display: inline-block;
+  padding: 1px 9px;
+  margin-right: 6px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  vertical-align: 1px;
+}
+.badge-soft {
+  background: var(--accent-bg);
+  color: var(--accent);
+  border: 1px solid var(--accent-line);
+}
+
+.pub-links { display: flex; flex-wrap: wrap; gap: 8px; font-size: .88rem; }
+.pub-links a {
+  padding: 2px 11px;
+  border: 1px solid var(--accent-line);
+  border-radius: 999px;
+  color: var(--accent);
+  font-weight: 600;
+}
+.pub-links a:hover { background: var(--accent-bg); border-color: var(--accent-2); }
+
+/* ---------- footer ---------- */
+footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px 6px 0;
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 760px) {
+  .container { padding: 16px 12px 32px; }
+  .card { padding: 22px 20px; }
+  .profile { flex-direction: column-reverse; align-items: center; gap: 20px; }
+  .profile-photo { width: 160px; }
+  .profile-text { width: 100%; }
+  h1 { font-size: 1.8rem; }
+  .pub { grid-template-columns: 1fr; gap: 14px; }
+  .pub-media { width: 100%; height: 190px; }
+  ul.timeline li { grid-template-columns: 1fr; gap: 2px; }
+  ul.news li { grid-template-columns: 72px 1fr; gap: 12px; }
+  footer { flex-direction: column; }
+}
+
+@media print {
+  body { background: #fff; }
+  .card { box-shadow: none; border-color: #ddd; break-inside: avoid; }
+}
