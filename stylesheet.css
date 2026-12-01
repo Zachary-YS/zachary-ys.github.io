@@ -140,8 +140,8 @@ img { display: block; max-width: 100%; }
 .section { padding: 52px 0; }
 .sec-head {
   display: flex; align-items: baseline; gap: 16px; margin-bottom: 24px; padding: 14px 20px;
-  border-radius: var(--radius-sm); background: linear-gradient(90deg, #f6c6d7 0%, #fad8e3 100%);
-  border: 1px solid rgba(210, 73, 126, .18);
+  border-radius: var(--radius-sm); background: linear-gradient(90deg, #fbdfe8 0%, #fdeaf0 100%);
+  border: 1px solid rgba(210, 73, 126, .12);
 }
 .sec-num { font-size: 13px; letter-spacing: .14em; color: var(--accent-deep); font-weight: 500; font-variant-numeric: tabular-nums; }
 .sec-head h2 { font-size: 30px; font-weight: 400; letter-spacing: -.03em; color: var(--ink); }
