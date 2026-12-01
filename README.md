@@ -34,6 +34,5 @@ DNS at GitHub Pages.
 ## TODO
 
 - [ ] Add the ALV Hugging Face link once there is one (only arXiv / Project Page / Code are listed now).
-- [ ] Confirm the author order of "Where Does Physical Recursive Self-Improvement Come From?" (OpenReview version); the list currently follows the arXiv tech report with Yingsheng Zhang inserted before the PIs.
 - [ ] Confirm months of the National Scholarship (2024, month set to 10) and MCM/ICM result (set to 2026-04) in News.
 - [ ] Fill in years for the Robotic Dog Competition and AI Challenge awards.

@@ -256,8 +256,8 @@ img { display: block; max-width: 100%; }
 /* ---------- contact ---------- */
 .section--contact { padding-bottom: 72px; }
 .contact {
-  display: grid; grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: center;
-  padding: 44px 48px; border-radius: var(--radius-lg);
+  display: grid; grid-template-columns: 0.85fr 1.3fr; gap: 48px; align-items: center;
+  padding: 44px 44px; border-radius: var(--radius-lg);
   background: linear-gradient(135deg, #fff5f8 0%, #fde6ee 100%);
   border: 1px solid var(--line);
 }
@@ -268,12 +268,12 @@ img { display: block; max-width: 100%; }
 .contact-list { list-style: none; margin: 0; padding: 0; }
 .contact-list li + li { border-top: 1px solid rgba(180, 51, 106, .14); }
 .contact-list a {
-  display: grid; grid-template-columns: 150px 1fr auto; align-items: baseline; gap: 16px;
+  display: grid; grid-template-columns: 136px 1fr auto; align-items: baseline; gap: 14px;
   padding: 16px 4px; color: var(--ink);
 }
 .contact-label { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-faint); }
 .contact-value {
-  font-size: 17px; font-weight: 500; letter-spacing: -.01em; overflow-wrap: anywhere;
+  font-size: 17px; font-weight: 500; letter-spacing: -.01em; white-space: nowrap;
   background: linear-gradient(var(--accent), var(--accent)) no-repeat 0 100% / 0 1.5px;
   transition: background-size .35s var(--ease), color .2s var(--ease);
 }
@@ -315,7 +315,7 @@ footer { border-top: 1px solid var(--line); background: var(--bg-soft); padding:
   .contact-copy h2 { font-size: 28px; }
   .contact-list a { grid-template-columns: 1fr auto; row-gap: 2px; }
   .contact-label { grid-column: 1 / -1; }
-  .contact-value { font-size: 16px; }
+  .contact-value { font-size: 16px; white-space: normal; overflow-wrap: anywhere; }
   .sec-head h2 { font-size: 26px; }
   .sec-head { flex-wrap: wrap; padding: 12px 16px; }
   .sec-note { flex-basis: 100%; margin-left: 0; margin-top: 2px; }
