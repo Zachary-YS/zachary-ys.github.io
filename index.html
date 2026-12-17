@@ -11,20 +11,20 @@
   <meta property="og:description" content="Undergraduate at Tsinghua University working on humanoid whole-body intelligence, vision-language-action models and world models.">
   <meta property="og:image" content="https://zachary-ys.github.io/images/portrait.jpg">
   <meta property="og:url" content="https://zachary-ys.github.io/">
+  <meta name="theme-color" content="#F3ECD8">
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Noto+Serif+SC:wght@400;500;700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,700;8..60,900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="stylesheet.css">
-  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
 <!-- ===================== Nav ===================== -->
 <nav class="nav" id="nav">
-  <div class="nav-blur" aria-hidden="true"></div>
   <div class="wrap nav-inner">
-    <a class="nav-logo" href="#top">Yingsheng Zhang<span class="name-dot" aria-hidden="true">.</span></a>
+    <a class="nav-brand" href="#top">Yingsheng Zhang <span class="cn" lang="zh">张颖盛</span></a>
+    <span class="nav-rule" aria-hidden="true"></span>
     <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
     <div class="nav-links" id="nav-links">
       <a href="#about">About</a>
@@ -34,75 +34,89 @@
       <a href="#experience">Experience</a>
       <a href="#honors">Honors</a>
       <a href="#contact">Contact</a>
-      <a class="nav-cv" href="files/cv_yingsheng_zhang.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a>
+      <a class="nav-cv" href="files/cv_yingsheng_zhang.pdf" target="_blank" rel="noopener">CV</a>
     </div>
   </div>
 </nav>
 
-<main id="top">
+<main>
 
-<!-- ===================== Hero / About ===================== -->
-<header class="intro" id="about">
-  <div class="intro-glow intro-glow--a" aria-hidden="true"></div>
-  <div class="intro-glow intro-glow--b" aria-hidden="true"></div>
-  <div class="wrap intro-grid">
-    <div class="intro-copy">
-      <h1 >Yingsheng Zhang <span class="cn">张颖盛</span></h1>
-      <p class="research-statement">
-        Toward <strong>whole-body intelligence</strong> for humanoid robots:
-        learning to <strong>move, understand and see</strong> as one.
-      </p>
-      <div class="intro-bio">
-        <p>
-          I work on humanoid robot learning. I develop
-          <strong class="key-phrase">vision-language-action policies and whole-body controllers</strong>
-          that scale with data and hold up on real robots, and I use <strong>world models</strong> to let robots
-          anticipate the consequences of their actions. Recently I focus on <strong>humanoid whole-body control</strong>
-          and <strong>agentic robots</strong>.
-        </p>
-        <p>
-          I am a B.Eng. student in Automation at <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>
-          and a member of the General Artificial Intelligence Experimental Class (通班), graduating in 2027.
-          I currently work on humanoid whole-body intelligence as a research intern at
-          <a href="https://www.galbot.com/">Galbot</a>. In 2024 I received the <strong>National Scholarship</strong>,
-          the first student from Hong Kong, Macau or Taiwan at Tsinghua to do so.
-        </p>
+<!-- ===================== Hero ===================== -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-card">
+      <img class="hero-art" src="images/hero-sunset-1200.jpg"
+           srcset="images/hero-sunset-1200.jpg 1200w, images/hero-sunset-2200.jpg 2200w"
+           sizes="(max-width: 1160px) 100vw, 1100px" width="2200" height="990" fetchpriority="high"
+           alt="A minimal painting of a beach at sunset, with seagulls over the sea">
+      <div class="hero-copy">
+        <h1>Yingsheng Zhang</h1>
+        <p class="hero-statement">Toward whole-body intelligence for humanoid robots.</p>
+        <span class="hero-dash" aria-hidden="true"></span>
+        <p class="hero-sub">Learning to move, understand and see as one.</p>
+        <div class="hero-actions">
+          <a class="btn btn-ink" href="files/cv_yingsheng_zhang.pdf" target="_blank" rel="noopener">Curriculum Vitae <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
       </div>
-      <p class="application-note"><span class="status-dot" aria-hidden="true"></span><span>Applying for <strong>Fall 2027 PhD programs</strong>.</span></p>
-      <div class="intro-actions">
-        <a class="cv-link" href="files/cv_yingsheng_zhang.pdf" target="_blank" rel="noopener">CV <span class="file-type">PDF</span></a>
+      <span class="seal" lang="zh" aria-hidden="true">张颖盛</span>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== About ===================== -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-copy">
+      <p>
+        I work on humanoid robot learning. I develop
+        <strong class="key-phrase">vision-language-action policies and whole-body controllers</strong>
+        that scale with data and hold up on real robots, and I use <strong>world models</strong> to let robots
+        anticipate the consequences of their actions. Recently I focus on <strong>humanoid whole-body control</strong>
+        and <strong>agentic robots</strong>.
+      </p>
+      <p>
+        I am a B.Eng. student in Automation at <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>
+        and a member of the General Artificial Intelligence Experimental Class (<span lang="zh">通班</span>), graduating in 2027.
+        I currently work on humanoid whole-body intelligence as a research intern at
+        <a href="https://www.galbot.com/">Galbot</a>. In 2024 I received the <strong>National Scholarship</strong>,
+        the first student from Hong Kong, Macau or Taiwan at Tsinghua to do so.
+      </p>
+      <p class="application-note"><span class="sun-dot" aria-hidden="true"></span><span>Applying for <strong>Fall 2027 PhD programs</strong>.</span></p>
+      <div class="pill-links">
+        <a href="files/cv_yingsheng_zhang.pdf" target="_blank" rel="noopener">CV</a>
         <a href="mailto:yingchen23@mails.tsinghua.edu.cn">Email</a>
         <a href="https://scholar.google.com/citations?user=MCyEMLcAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
         <a href="https://github.com/Zachary-YS" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
-
-    <figure class="intro-side">
-      <img class="portrait" src="images/portrait.jpg" width="700" height="800" alt="Yingsheng Zhang by the lake at Beihai Park, Beijing" fetchpriority="high">
+    <figure class="about-photo">
+      <img src="images/portrait.jpg" width="700" height="800" alt="Yingsheng Zhang by the lake at Beihai Park, Beijing">
       <figcaption>Beihai Park, Beijing</figcaption>
     </figure>
   </div>
-</header>
+</section>
 
 <!-- ===================== News ===================== -->
 <section class="section" id="news">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">01</span>
-      <h2>News</h2>
-      <button type="button" class="news-more" id="news-toggle" aria-expanded="false">All news <span aria-hidden="true">↓</span></button>
+      <span class="sec-num">01<i>/</i></span>
+      <div class="sec-title"><h2><span>News</span></h2><p class="sec-sub">Recent updates</p></div>
+      <div class="sec-aside"><button type="button" class="news-more" id="news-toggle" aria-expanded="false">All news <span aria-hidden="true">↓</span></button></div>
     </div>
     <ul class="news-list" id="news-list">
-      <li class="news-item"><span class="news-date">11/2026</span><span class="news-content">Our paper <a href="https://arxiv.org/abs/2611.37854">ALV</a>, building humanoid <strong>whole-body intelligence</strong> from action to language to vision, is out on arXiv.</span></li>
-      <li class="news-item"><span class="news-date">11/2026</span><span class="news-content"><a href="https://arxiv.org/abs/2611.21607">ScaleVLA</a>, scaling VLA models to a <strong>552B</strong> backbone, is out on arXiv.</span></li>
-      <li class="news-item"><span class="news-date">10/2026</span><span class="news-content"><a href="https://arxiv.org/abs/2610.26855">Ropedia W0</a>, a cross-embodiment loco-manipulation <strong>world model</strong>, is out on arXiv.</span></li>
-      <li class="news-item"><span class="news-date">06/2026</span><span class="news-content">Started as a research intern at <a href="https://www.galbot.com/">Galbot</a>, working on humanoid whole-body intelligence.</span></li>
-      <li class="news-item"><span class="news-date">04/2026</span><span class="news-content">Our team won <strong>Meritorious Winner</strong> at MCM/ICM 2026.</span></li>
-      <li class="news-item"><span class="news-date">03/2026</span><span class="news-content"><a href="https://arxiv.org/abs/2603.01229">RMBench</a>, a benchmark for <strong>memory-dependent</strong> robotic manipulation, is out on arXiv.</span></li>
-      <li class="news-item news-extra"><span class="news-date">08/2025</span><span class="news-content">Summer research at the School of Psychological and Cognitive Sciences, Peking University.</span></li>
-      <li class="news-item news-extra"><span class="news-date">10/2024</span><span class="news-content">Awarded the <strong>National Scholarship</strong> (国家奖学金), the first student from Hong Kong, Macau or Taiwan at Tsinghua to receive it.</span></li>
-      <li class="news-item news-extra"><span class="news-date">10/2024</span><span class="news-content">Joined <a href="https://iiis.tsinghua.edu.cn/">IIIS, Tsinghua University</a> as an AI infrastructure research intern.</span></li>
-      <li class="news-item news-extra"><span class="news-date">08/2023</span><span class="news-content">Started my undergraduate study at Tsinghua University.</span></li>
+      <li class="news-item news-item--accent"><span class="news-date">Dec 2026</span><span class="news-content"><a href="https://arxiv.org/abs/2610.26855">Ropedia W0</a> (Xperience-0), our cross-embodiment loco-manipulation <strong>world model</strong>, is accepted to <strong>ICLR 2027</strong>.</span></li>
+      <li class="news-item"><span class="news-date">Nov 2026</span><span class="news-content">Our paper <a href="https://arxiv.org/abs/2611.37854">ALV</a>, building humanoid <strong>whole-body intelligence</strong> from action to language to vision, is out on arXiv.</span></li>
+      <li class="news-item"><span class="news-date">Nov 2026</span><span class="news-content"><a href="https://arxiv.org/abs/2611.21607">ScaleVLA</a>, scaling VLA models to a <strong>552B</strong> backbone, is out on arXiv.</span></li>
+      <li class="news-item"><span class="news-date">Oct 2026</span><span class="news-content"><a href="https://arxiv.org/abs/2610.26855">Ropedia W0</a>, a cross-embodiment loco-manipulation <strong>world model</strong>, is out on arXiv.</span></li>
+      <li class="news-item"><span class="news-date">Jun 2026</span><span class="news-content">Started as a research intern at <a href="https://www.galbot.com/">Galbot</a>, working on humanoid whole-body intelligence.</span></li>
+      <li class="news-item"><span class="news-date">Apr 2026</span><span class="news-content">Our team won <strong>Meritorious Winner</strong> at MCM/ICM 2026.</span></li>
+      <li class="news-item news-extra"><span class="news-date">Mar 2026</span><span class="news-content"><a href="https://arxiv.org/abs/2603.01229">RMBench</a>, a benchmark for <strong>memory-dependent</strong> robotic manipulation, is out on arXiv.</span></li>
+      <li class="news-item news-extra"><span class="news-date">Aug 2025</span><span class="news-content">Summer research at the School of Psychological and Cognitive Sciences, Peking University.</span></li>
+      <li class="news-item news-extra"><span class="news-date">Oct 2024</span><span class="news-content">Awarded the <strong>National Scholarship</strong> (<span lang="zh">国家奖学金</span>), the first student from Hong Kong, Macau or Taiwan at Tsinghua to receive it.</span></li>
+      <li class="news-item news-extra"><span class="news-date">Oct 2024</span><span class="news-content">Joined <a href="https://iiis.tsinghua.edu.cn/">IIIS, Tsinghua University</a> as an AI infrastructure research intern.</span></li>
+      <li class="news-item news-extra"><span class="news-date">Aug 2023</span><span class="news-content">Started my undergraduate study at Tsinghua University.</span></li>
     </ul>
   </div>
 </section>
@@ -111,57 +125,56 @@
 <section class="section" id="publications">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">02</span>
-      <h2>Publications</h2>
-      <span class="sec-note">* Equal contribution</span>
+      <span class="sec-num">02<i>/</i></span>
+      <div class="sec-title"><h2><span>Publications</span></h2><p class="sec-sub">Selected papers</p></div>
+      <div class="sec-aside">* Equal contribution</div>
     </div>
 
     <div class="pub-list">
       <article class="pub-item">
-        <div class="pub-thumb"><img src="images/alv.jpg" alt="ALV"></div>
+        <div class="pub-thumb"><img src="images/alv.jpg" alt="ALV teaser"></div>
         <div class="pub-body">
           <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.37854">ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision</a></h3>
           <p class="pub-authors">Zhuo Cao*, <strong>Yingsheng Zhang</strong>*, Zekun Qi*, Xuchuan Chen, Zekai Li, Dairu Liu, Ruixi Yu, Luyang Niu, He Wang, Li Yi</p>
           <p class="pub-note">* Equal contribution, listed in random order</p>
-          <p class="pub-meta"><span class="tag">Preprint</span><span class="pub-year">arXiv Preprint, 2026</span>
-            <span class="pub-links"><a href="https://arxiv.org/abs/2611.37854">arXiv</a><a href="https://galaxygeneralrobotics.github.io/alv/">Project Page</a><a href="https://github.com/GalaxyGeneralRobotics/ALV">Code</a></span></p>
+          <p class="pub-venue"><span class="tag">Preprint</span><span>arXiv Preprint, 2026</span></p>
+          <p class="pub-links"><a href="https://arxiv.org/abs/2611.37854">arXiv</a><a href="https://galaxygeneralrobotics.github.io/alv/">Project Page</a><a href="https://github.com/GalaxyGeneralRobotics/ALV">Code</a></p>
           <p class="pub-desc">Whole-body intelligence built from the body up: an execution-grounded action space from tracker-verified motion, a language-conditioned flow policy for interactive whole-body control, then visual conditioning post-trained on teleoperated data. I led the VLA and whole-body tracking integration and the real-robot deployment on Unitree G1.</p>
         </div>
       </article>
 
       <article class="pub-item">
-        <div class="pub-thumb"><img src="images/scalevla.jpg" alt="ScaleVLA"></div>
+        <div class="pub-thumb"><img src="images/scalevla.jpg" alt="ScaleVLA overview"></div>
         <div class="pub-body">
           <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.21607">ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters</a></h3>
           <p class="pub-authors">Ruixi Yu*, Dairu Liu*, Xuchuan Chen*, Zekun Qi*, Zekai Li, Zhuo Cao, Luyang Niu, <strong>Yingsheng Zhang</strong>, Sikai Liang, Ke Fan, He Wang, Li Yi</p>
-          <p class="pub-meta"><span class="tag">Preprint</span><span class="pub-year">arXiv Preprint, 2026</span>
-            <span class="pub-links"><a href="https://arxiv.org/abs/2611.21607">arXiv</a><a href="https://galaxygeneralrobotics.github.io/scalevla/">Project Page</a><a href="https://github.com/GalaxyGeneralRobotics/ScaleVLA">Code</a></span></p>
+          <p class="pub-venue"><span class="tag">Preprint</span><span>arXiv Preprint, 2026</span></p>
+          <p class="pub-links"><a href="https://arxiv.org/abs/2611.21607">arXiv</a><a href="https://galaxygeneralrobotics.github.io/scalevla/">Project Page</a><a href="https://github.com/GalaxyGeneralRobotics/ScaleVLA">Code</a></p>
           <p class="pub-desc">Connects a 552B frontier VLM backbone to a trainable action DiT and compares backbones from 2B to 552B: better sample efficiency, generalization and precise manipulation at 216 ms per action chunk.</p>
         </div>
       </article>
 
       <article class="pub-item">
-        <div class="pub-thumb"><img src="images/ropedia.jpg" alt="Ropedia W0"></div>
+        <div class="pub-thumb"><img src="images/ropedia.jpg" alt="Ropedia W0 overview"></div>
         <div class="pub-body">
           <h3 class="pub-title"><a href="https://arxiv.org/abs/2610.26855">Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience</a></h3>
           <p class="pub-authors">Tianqi Liu, Hanfei Zhao, Qifeng Liang, Hui En Pang, Jiarui Xu, Sayang Mu, Penghao Qiu, <strong>Yingsheng Zhang</strong>, Jun Wang, Ziang Cao, Mingze Sun, Yukang Cao, Fangzhou Hong, Zhaoxi Chen, Ziwei Liu</p>
-          <p class="pub-meta"><span class="tag">Preprint</span><span class="pub-year">arXiv Preprint, 2026</span>
-            <span class="pub-links"><a href="https://arxiv.org/abs/2610.26855">arXiv</a><a href="https://ropedia.github.io/ropedia-w0/">Project Page</a><a href="https://github.com/Ropedia/ropedia-w0">Code</a></span></p>
+          <p class="pub-venue"><span class="tag tag-seal">ICLR 2027</span><span>International Conference on Learning Representations (<b>ICLR</b>), 2027</span></p>
+          <p class="pub-links"><a href="https://arxiv.org/abs/2610.26855">arXiv</a><a href="https://ropedia.github.io/ropedia-w0/">Project Page</a><a href="https://github.com/Ropedia/ropedia-w0">Code</a></p>
           <p class="pub-desc">The first egocentric loco-manipulation world foundation model spanning humans and robots, trained on 10k hours of human and 3k hours of robot data with a unified kinematic representation.</p>
         </div>
       </article>
 
       <article class="pub-item">
-        <div class="pub-thumb"><img src="images/rmbench.jpg" alt="RMBench"></div>
+        <div class="pub-thumb"><img src="images/rmbench.jpg" alt="RMBench tasks"></div>
         <div class="pub-body">
           <h3 class="pub-title"><a href="https://arxiv.org/abs/2603.01229">RMBench: Memory-Dependent Robotic Manipulation Benchmark with Insights into Policy Design</a></h3>
           <p class="pub-authors">Tianxing Chen, Yuran Wang, Mingleyang Li, Yan Qin, Hao Shi, Zixuan Li, Yifan Hu, <strong>Yingsheng Zhang</strong>, Kaixuan Wang, Yue Chen, Hongcheng Wang, Junjie Wang, Tianhang Yang, Renjing Xu, Ruihai Wu, Yao Mu, Yaodong Yang, Hao Dong, Ping Luo</p>
-          <p class="pub-meta"><span class="tag">Preprint</span><span class="pub-year">arXiv Preprint, 2026</span>
-            <span class="pub-links"><a href="https://arxiv.org/abs/2603.01229">arXiv</a><a href="https://rmbench.github.io/">Project Page</a></span></p>
+          <p class="pub-venue"><span class="tag">Preprint</span><span>arXiv Preprint, 2026</span></p>
+          <p class="pub-links"><a href="https://arxiv.org/abs/2603.01229">arXiv</a><a href="https://rmbench.github.io/">Project Page</a></p>
           <p class="pub-desc">Nine manipulation tasks spanning multiple levels of memory complexity, plus Mem-0, a modular policy with explicit memory. I integrated mainstream policies into the benchmark and helped design the metrics.</p>
         </div>
       </article>
-
     </div>
   </div>
 </section>
@@ -170,21 +183,21 @@
 <section class="section" id="education">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">03</span>
-      <h2>Education</h2>
+      <span class="sec-num">03<i>/</i></span>
+      <div class="sec-title"><h2><span>Education</span></h2><p class="sec-sub">Where I study</p></div>
     </div>
-    <div class="edu">
+    <div class="card edu">
       <div class="edu-main">
         <h3><a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a></h3>
         <p class="edu-degree">B.Eng. in Automation · <a href="https://www.au.tsinghua.edu.cn/">Department of Automation</a></p>
         <p class="edu-date">Aug 2023 – Jul 2027 (expected)</p>
         <p class="edu-note">Member of the General Artificial Intelligence Experimental Class.</p>
       </div>
-      <dl class="edu-stats">
-        <div><dt>GPA</dt><dd>3.9<em>+</em><span>/ 4.0</span></dd></div>
-        <div><dt>Rank</dt><dd>5<span>/ 172</span></dd></div>
-        <div><dt>Top</dt><dd>3%<span>of class</span></dd></div>
-      </dl>
+      <div class="edu-stats">
+        <div class="stat"><p class="stat-top"><span class="stat-num">3.9<sup>+</sup></span><span class="stat-label">GPA</span></p><p class="stat-note">out of 4.0</p></div>
+        <div class="stat"><p class="stat-top"><span class="stat-num">5</span><span class="stat-label">Rank</span></p><p class="stat-note">out of 172</p></div>
+        <div class="stat"><p class="stat-top"><span class="stat-num">3%</span><span class="stat-label">Top</span></p><p class="stat-note">of the major</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -193,8 +206,8 @@
 <section class="section" id="experience">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">04</span>
-      <h2>Research experience</h2>
+      <span class="sec-num">04<i>/</i></span>
+      <div class="sec-title"><h2><span>Research experience</span></h2><p class="sec-sub">Labs &amp; internships</p></div>
     </div>
     <ol class="timeline">
       <li>
@@ -240,14 +253,14 @@
 <section class="section" id="honors">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">05</span>
-      <h2>Honors &amp; Awards</h2>
+      <span class="sec-num">05<i>/</i></span>
+      <div class="sec-title"><h2><span>Honors &amp; Awards</span></h2><p class="sec-sub">Scholarships &amp; competitions</p></div>
     </div>
     <div class="honor-cols">
       <div class="honor-col">
         <h3 class="honor-col-title">Scholarships</h3>
         <ul class="honor-list">
-          <li><span class="honor-year">2024</span><span class="honor-text"><strong>National Scholarship</strong> (国家奖学金)<span class="honor-org">Ministry of Education of China · the first student from Hong Kong, Macau or Taiwan at Tsinghua to receive it</span></span></li>
+          <li><span class="honor-year">2024</span><span class="honor-text"><strong>National Scholarship</strong> (<span lang="zh">国家奖学金</span>)<span class="honor-org">Ministry of Education of China · the first student from Hong Kong, Macau or Taiwan at Tsinghua to receive it</span></span></li>
           <li><span class="honor-year">2025</span><span class="honor-text"><strong>First-Prize Scholarship</strong> for Hong Kong, Macau and Taiwan Students<span class="honor-org">Ministry of Education of China · second time</span></span></li>
           <li><span class="honor-year">2025</span><span class="honor-text"><strong>Scholarship for Excellence in Arts</strong><span class="honor-org">Tsinghua University</span></span></li>
           <li><span class="honor-year">2024</span><span class="honor-text"><strong>First-Prize Scholarship</strong> for Hong Kong, Macau and Taiwan Students<span class="honor-org">Ministry of Education of China</span></span></li>
@@ -272,12 +285,12 @@
 
 <!-- ===================== Beyond ===================== -->
 <section class="section" id="beyond">
-  <div class="wrap beyond">
+  <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">06</span>
-      <h2>Beyond research</h2>
+      <span class="sec-num">06<i>/</i></span>
+      <div class="sec-title"><h2><span>Beyond research</span></h2><p class="sec-sub">Life outside the lab</p></div>
     </div>
-    <p>
+    <p class="beyond-text">
       I grew up in Macau and speak Cantonese natively. On campus I write English-language stories for Tsinghua’s
       Global Communication Office, help run the Cantonese Association and the Macau Cultural Association, host the
       Department of Automation’s student festival, and run relays and hurdles for the department’s track team.
@@ -291,7 +304,17 @@
   <div class="wrap">
     <div class="contact">
       <div class="contact-copy">
-        <span class="sec-num">07</span>
+        <svg class="contact-art" viewBox="0 0 160 64" aria-hidden="true">
+          <circle cx="104" cy="46" r="20" fill="#CC3B2E"/>
+          <rect x="0" y="46" width="160" height="18" fill="#1E4663"/>
+          <path d="M0 46.5 H160" stroke="#F3ECD8" stroke-opacity=".7" stroke-width="1.2"/>
+          <path d="M24 55 q6 -3 12 0 t12 0 M98 58 q6 -3 12 0 t12 0" fill="none" stroke="#F3ECD8" stroke-opacity=".55" stroke-width="1.4" stroke-linecap="round"/>
+          <g fill="none" stroke="#F3ECD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path transform="translate(52 22) scale(.55)" d="M-26,3 C-20,-6 -11,-9 -3,1 Q0,4 3,1 C11,-9 20,-6 26,3"/>
+            <path transform="translate(70 12) scale(.4)" d="M-26,3 C-20,-6 -11,-9 -3,1 Q0,4 3,1 C11,-9 20,-6 26,3"/>
+          </g>
+        </svg>
+        <span class="sec-num sec-num--light">07<i>/</i></span>
         <h2>Get in touch</h2>
         <p>
           I am always happy to talk about humanoid robots, embodied AI, or life at Tsinghua.
@@ -311,9 +334,12 @@
 </main>
 
 <footer>
-  <div class="wrap footer-inner">
-    <span>© 2026 Yingsheng Zhang</span>
-    <span>Updated November 2026 · <a href="#top">Back to top ↑</a></span>
+  <div class="wrap">
+    <div class="footer-inner">
+      <span>© 2026 Yingsheng Zhang · Beijing</span>
+      <span class="footer-rule" aria-hidden="true"></span>
+      <span class="footer-meta">Updated December 2026 · <a href="#top">Back to top ↑</a></span>
+    </div>
   </div>
 </footer>
 
@@ -337,13 +363,12 @@
     links.addEventListener('click', function (e) { if (e.target.tagName === 'A') document.body.classList.remove('nav-open'); });
   }
 
-  // Nav shadow + active link
-  var nav = document.getElementById('nav'), secs = document.querySelectorAll('main section[id], header[id]');
+  // Active nav link
+  var secs = document.querySelectorAll('main section[id]');
   var navAs = document.querySelectorAll('.nav-links a[href^="#"]');
   function onScroll() {
-    nav.classList.toggle('scrolled', window.scrollY > 8);
     var cur = '';
-    secs.forEach(function (s) { if (window.scrollY + 120 >= s.offsetTop) cur = s.id; });
+    secs.forEach(function (s) { if (window.scrollY + 140 >= s.offsetTop) cur = s.id; });
     navAs.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + cur); });
   }
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
