@@ -2,8 +2,8 @@
    Ukiyo-e woodblock editorial style on washi paper, with oil-paint sunset tones.
    Palette: ~70% washi #F3ECD8 · ~22% ukiyo indigo #1E4663 · ~8% seal vermilion #CC3B2E,
    plus a warm ochre brush (#E8B56A) taken from the sunset painting.
-   Vermilion is used in two ways: solid seal grounds with washi text (.zhu-seal, .seal-label, honors tabs,
-   ICLR tag, red buttons) and a translucent dry-brush underlay under key phrases (.zhu). */
+   Vermilion appears as framed seal labels with washi text (.zhu-seal, .seal-label, honors tabs, ICLR tag),
+   red buttons, section-number slashes and the map dot. */
 
 :root {
   --washi: #F3ECD8;
@@ -15,7 +15,7 @@
   --ochre: #E8B56A;
   --ink: #2A2621;
   --ink-soft: #4F483F;
-  --ink-faint: #84786A;
+  --ink-faint: #5E564B;
   --rule: rgba(30, 70, 99, .26);
   --rule-soft: rgba(30, 70, 99, .14);
   --serif: 'Source Serif 4', 'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', Georgia, serif;
@@ -113,12 +113,7 @@ img { display: block; max-width: 100%; }
 .btn-ghost { border: 1px solid var(--indigo); color: var(--indigo); background: rgba(250, 246, 236, .55); }
 .btn-ghost:hover { background: var(--indigo); color: var(--washi-light); }
 
-/* ---------- vermilion: seal grounds and brush underlays ---------- */
-.zhu-brush {
-  padding: .04em .5em .1em; margin: 0 -.12em; white-space: nowrap; color: #FAF1E0;
-  background: url("images/brush-zhu.png") center / 100% 100% no-repeat;
-  -webkit-box-decoration-break: clone; box-decoration-break: clone;
-}
+/* ---------- vermilion seal labels ---------- */
 .zhu-seal {
   padding: .02em .32em .08em; border-radius: 4px; white-space: nowrap;
   color: #F8EFDD; background: var(--vermilion);
@@ -126,12 +121,6 @@ img { display: block; max-width: 100%; }
   -webkit-box-decoration-break: clone; box-decoration-break: clone;
 }
 .zhu-seal--sm { padding: .06em .42em .1em; font-size: .88em; font-weight: 700; letter-spacing: .05em; }
-.zhu {
-  padding: 0 .12em; margin: 0 -.04em;
-  background: url("images/brush-red.png") no-repeat 0 74% / 100% .6em;
-  -webkit-box-decoration-break: clone; box-decoration-break: clone;
-  font-weight: 700; color: var(--ink);
-}
 .seal-label {
   display: inline-block; padding: 6px 16px 7px; border-radius: 5px;
   font-size: 15.5px; font-weight: 700; line-height: 1.35; letter-spacing: .03em;
@@ -295,7 +284,7 @@ img { display: block; max-width: 100%; }
 .honor-text { font-size: 16px; line-height: 1.6; color: var(--ink-soft); }
 .honor-org { display: block; margin-top: 2px; font-size: 14px; line-height: 1.55; color: var(--ink-faint); }
 .honor-first { display: block; margin-top: 3px; font-size: 15px; line-height: 1.7; }
-.honor-first .zhu { color: #1F1B17; }
+.honor-first b { color: #1F1B17; }
 .honor-again { font-weight: 700; color: var(--ink); }
 
 /* ---------- beyond ---------- */
@@ -315,10 +304,10 @@ img { display: block; max-width: 100%; }
 .contact > * { position: relative; }
 .contact-art { display: block; width: 160px; height: 64px; margin-bottom: 18px; border-radius: 6px; }
 .sec-num--light { color: var(--washi); font-size: 52px; }
-.sec-num--light i { color: rgba(243, 236, 216, .55); }
+.sec-num--light i { color: rgba(243, 236, 216, .72); }
 .contact-copy h2 { margin-top: 10px; font-size: 34px; font-weight: 900; color: var(--washi-light); }
-.contact-copy p { margin-top: 12px; max-width: 400px; font-size: 16.5px; line-height: 1.75; color: rgba(243, 236, 216, .82); }
-.contact-copy .contact-loc { margin-top: 16px; font-family: var(--italic); font-style: italic; font-size: 18px; color: rgba(243, 236, 216, .6); }
+.contact-copy p { margin-top: 12px; max-width: 400px; font-size: 16.5px; line-height: 1.75; color: rgba(243, 236, 216, .92); }
+.contact-copy .contact-loc { margin-top: 16px; font-family: var(--italic); font-style: italic; font-size: 18px; color: rgba(243, 236, 216, .78); }
 .contact-list { list-style: none; margin: 0; padding: 0; }
 .contact-list li + li { border-top: 1px solid rgba(243, 236, 216, .18); }
 .contact-list a, .contact-list button {
@@ -328,13 +317,13 @@ img { display: block; max-width: 100%; }
   width: 100%; margin: 0; border: 0; background: none; font: inherit; text-align: left; cursor: pointer;
 }
 .contact-hint { font-family: var(--italic); font-style: italic; font-size: 17px; white-space: nowrap; }
-.contact-label { font-size: 12px; font-weight: 500; letter-spacing: .14em; white-space: nowrap; text-transform: uppercase; color: rgba(243, 236, 216, .58); }
+.contact-label { font-size: 12px; font-weight: 500; letter-spacing: .14em; white-space: nowrap; text-transform: uppercase; color: rgba(243, 236, 216, .76); }
 .contact-value {
   font-size: 17.5px; font-weight: 700; white-space: nowrap;
   background: linear-gradient(var(--ochre), var(--ochre)) no-repeat 0 100% / 0 1.5px;
   transition: background-size .35s var(--ease), color .2s var(--ease);
 }
-.contact-arrow { font-size: 16px; color: rgba(243, 236, 216, .55); transition: transform .3s var(--ease), color .2s var(--ease); }
+.contact-arrow { font-size: 16px; color: rgba(243, 236, 216, .72); transition: transform .3s var(--ease), color .2s var(--ease); }
 .contact-list a:hover .contact-value, .contact-list button:hover .contact-value { color: #fff; background-size: 100% 1.5px; }
 .contact-list a:hover .contact-arrow { color: var(--ochre); transform: translate(3px, -3px); }
 .contact-list button:hover .contact-hint { color: var(--ochre); }

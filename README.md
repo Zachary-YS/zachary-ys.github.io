@@ -4,8 +4,7 @@ Personal academic homepage of Yingsheng Zhang (张颖盛). Plain HTML + CSS + a 
 
 Style: Japanese woodblock (ukiyo-e) editorial layout on washi paper, with oil-paint sunset tones.
 Palette is about 70% washi `#F3ECD8`, 22% ukiyo indigo `#1E4663`, 8% seal vermilion `#CC3B2E`, plus an ochre brush `#E8B56A`.
-Vermilion grounds: `.zhu-brush` (washi text on an opaque red brush, hero phrase), `.seal-label` / `.zhu-seal` / honors tabs
-(framed seal labels), `.zhu` (translucent red brush under the lower half of key phrases).
+Vermilion seal labels (washi text on red): `.seal-label`, `.zhu-seal`, the honors column titles and the ICLR tag.
 Typefaces (Google Fonts): Source Serif 4 for Latin text, Noto Serif SC for Chinese, Cormorant Garamond italic for numerals and accents.
 
 Live at: https://zachary-ys.github.io/
@@ -18,9 +17,8 @@ stylesheet.css    styles; colors live in the :root block at the top
 images/           portrait.jpg (700x800 crop of Desktop/cv/photo.jpg), paper thumbnails, favicon.svg
                   hero-sunset-1200.jpg / -2200.jpg  the beach-sunset-seagull painting in the hero card
                   paper.jpg  seamless washi tile (page background), brush.png  ochre brush under section titles
-                  brush-zhu.png / brush-red.png  opaque and translucent vermilion brush grounds
                   world-dots.svg  dot-matrix world map for the visitor card (viewBox 720x284, lon/lat x2, lat 84..-58)
-images/src/       hero-sunset.svg and gen_hero.py (painting), gen_map.py (world map), brush-*.html (brush grounds)
+images/src/       hero-sunset.svg and gen_hero.py (painting), gen_map.py (world map)
 files/            cv_yingsheng_zhang.pdf
 .nojekyll         tells GitHub Pages to serve files as-is
 ```
@@ -40,8 +38,6 @@ files/            cv_yingsheng_zhang.pdf
   widget script inside `.vmap`.
 - Redraw the map: `python3 -I images/src/gen_map.py ne_110m_land.geojson images/world-dots.svg`
   (Natural Earth 110m land GeoJSON).
-- Redraw a brush: open `images/src/brush-*.html` in headless Chrome at 800x110 with a transparent background,
-  screenshot, then crop the PNG to its painted area.
 - Preview locally: `python3 -m http.server 8000` in this folder, then open http://localhost:8000/.
 
 ## Deploy
